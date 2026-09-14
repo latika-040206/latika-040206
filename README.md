@@ -4,7 +4,7 @@ Name : Latika Shekhawat
 Branch : Computer Science Engineering
 
 
-Year : 1st year
+Year : 2nd year
 
 
 University: VIT BHOPAL UNIVERSITY
